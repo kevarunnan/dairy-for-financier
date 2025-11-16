@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dairy for Financier</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Dairy for Financier</h1>
+            <div class="button-group">
+                <button id="profitBtn" class="action-btn">Profit</button>
+                <button id="notesBtn" class="action-btn">Notes</button>
+                <button id="aboutBtn" class="action-btn">About</button>
+            </div>
+        </header>
+
+        <div class="table-wrapper">
+            <table id="dataTable">
+                <thead>
+                    <tr>
+                        <th>PERSON</th>
+                        <th>PHONE NUMBER</th>
+                        <th>MONEY GIVEN TO THEM</th>
+                        <th>VATTI</th>
+                        <th>ASSAL</th>
+                        <th>NAME</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    <!-- Rows will be added dynamically -->
+                </tbody>
+            </table>
+        </div>
+
+        <button id="addRowBtn" class="add-row-btn">Add New Row</button>
+    </div>
+
+    <!-- Camera Modal -->
+    <div id="cameraModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Take Photo</h2>
+            <video id="video" autoplay></video>
+            <canvas id="canvas" style="display: none;"></canvas>
+            <div class="camera-controls">
+                <button id="captureBtn">Capture Photo</button>
+                <button id="cancelCameraBtn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profit Modal -->
+    <div id="profitModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Total Profit</h2>
+            <p id="profitResult" class="profit-result"></p>
+        </div>
+    </div>
+
+    <!-- Notes Modal -->
+    <div id="notesModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Monthly Profit</h2>
+            <p id="monthlyProfit" class="profit-result"></p>
+        </div>
+    </div>
+
+    <!-- About Modal -->
+    <div id="aboutModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>About</h2>
+            <p>Made by <strong>VARUNNAN ELANGOVAN</strong></p>
+            <p>This app is useful for financier.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
